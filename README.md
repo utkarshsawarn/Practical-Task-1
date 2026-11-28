@@ -96,7 +96,7 @@ How to run it
 
 Files
 
-* `download (4) download (5) download (6) download (7) download (8) download (9)` – screenshots of the plots from Colab
+* `ColabHistograms ColabBoxplots ColabCorrelation ColabScatter ColabConfusionMatrix ColabNoiseMetrics` – screenshots of the plots from Colab
 
 * `Student_PerformanceGoogleColab.ipynb` – the notebook with code and plots
 
